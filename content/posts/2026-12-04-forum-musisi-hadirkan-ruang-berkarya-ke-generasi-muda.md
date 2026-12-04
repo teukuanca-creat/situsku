@@ -26,7 +26,7 @@ Forum Musisi hadir untuk mengisi jarak itu, menyatukan mereka yang selama ini be
 
 ## Bergerak Lewat Kegiatan Rutin
 
-Forum ini tidak berhenti pada wacana. Mereka menjalankan program kegiatan rutin yang bisa disaksikan langsung oleh publik, antara lain pagelaran musik dan seni, sesi nge-jam bersama, dan berbagai penampilan umum lainnya.
+Forum ini tidak berhenti pada wacana. Mereka menjalankan program kegiatan rutin yang bisa disaksikan langsung oleh publik, antara lain pagelaran musik dan seni, sesi nge-jam bersama, dan berbagai penampilan umum lainnya[.](https://portalnusa.com/2026/11/29/musisi-senior-simeulue-turun-gunung-papa-rock-band-hidupkan-gairah-musik-lintas-generasi/?fbclid=Iwb21leAV4eJhjbGNrBXh31GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf09KIy9e-tQXJ_Lnw-XD3ay9MYDLN6y7eNIYsJkHRZDzLKOTiBUlHRsc4vfs_aem_sPoGLlQs_yD8GL97b1rA1g)
 
 Sesi nge-jam punya nilai tersendiri. Di sana musisi dari latar belakang berbeda duduk dan bermain bersama tanpa sekat. Ada yang sudah lama malang melintang di dunia musik, ada pula yang baru berani memegang mikrofon.
 
@@ -110,6 +110,6 @@ Bagi pecinta musik, pelajar yang ingin belajar, maupun orang tua yang mencari ke
 
 ## Penutup
 
-Simeulue punya banyak bakat yang menunggu kesempatan. Forum Musisi Simeulue sudah mulai membukakan pintunya lewat panggung, sesi jam, dan kelas-kelas pemula. Tugas kita bersama adalah menjaga agar denyut ini tidak padam: hadir, mendukung, dan memberi ruang.
+Simeulue punya banyak bakat yang menunggu kesempatan. Forum Musisi Simeulue sudah mulai membukakan pintunya lewat panggung, sesi jam, dan kelas-kelas pemula. Tugas bersama adalah menjaga agar denyut itu tidak padam: hadir, mendukung, dan memberi ruang.
 
-Sebab dari panggung-panggung sederhana inilah lahir generasi yang percaya diri, berkarakter, dan siap membawa nama baik pulau ini ke mana pun mereka melangkah.
+Sebab dari panggung-panggung sederhana inilah lahir generasi yang percaya diri, berkarakter, dan siap membawa nama baik pulau simeulue ke mana pun mereka melangkah.
