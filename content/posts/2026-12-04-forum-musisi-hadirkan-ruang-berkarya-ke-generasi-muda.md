@@ -28,6 +28,10 @@ Forum Musisi hadir untuk mengisi jarak itu, menyatukan mereka yang selama ini be
 
 Forum ini tidak berhenti pada wacana. Mereka menjalankan program kegiatan rutin yang bisa disaksikan langsung oleh publik, antara lain pagelaran musik dan seni, sesi nge-jam bersama, dan berbagai penampilan umum lainnya[.](https://portalnusa.com/2026/11/29/musisi-senior-simeulue-turun-gunung-papa-rock-band-hidupkan-gairah-musik-lintas-generasi/?fbclid=Iwb21leAV4eJhjbGNrBXh31GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf09KIy9e-tQXJ_Lnw-XD3ay9MYDLN6y7eNIYsJkHRZDzLKOTiBUlHRsc4vfs_aem_sPoGLlQs_yD8GL97b1rA1g)
 
+![](/images/IMG-20261027-WA0025.jpeg)
+
+*Foto: Rutinitas Latihan Band di Forum Musisi Simeulue* 
+
 Sesi nge-jam punya nilai tersendiri. Di sana musisi dari latar belakang berbeda duduk dan bermain bersama tanpa sekat. Ada yang sudah lama malang melintang di dunia musik, ada pula yang baru berani memegang mikrofon.
 
 Mereka saling mengisi, saling belajar, dan saling menguatkan. Dari ruang seperti inilah rasa kebersamaan tumbuh, dan itu modal penting bagi dunia musik mana pun.
