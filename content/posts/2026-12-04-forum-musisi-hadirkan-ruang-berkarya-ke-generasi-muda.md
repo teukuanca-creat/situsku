@@ -96,7 +96,7 @@ Tentu musik bukan satu-satunya jawaban, tetapi ia bisa menjadi pintu masuk yang 
 
 Remaja yang punya cita-cita di panggung akan berpikir dua kali sebelum menyia-nyiakan dirinya. Mereka punya komunitas yang saling menjaga dan teman-teman yang saling mengingatkan.
 
-## Dukungan Pemerintah Daerah dan Semua Pihak
+## Dukungan Semua Pihak
 
 Perjalanan sebuah komunitas tidak pernah mudah. Menyiapkan panggung, menata jadwal tampil, menyediakan perlengkapan, hingga menjaga semangat para anggota membutuhkan tenaga, waktu, dan biaya. 
 
