@@ -36,7 +36,7 @@ Malam tahun baru pun tidak diberi perlakuan istimewa. Ia dilewati sebagaimana ma
 
 Bagi saya, ini bukan kekurangan, dan bukan pula tanda pulau ini ketinggalan. Justru dari situ terlihat bahwa sebuah daerah bisa punya iramanya sendiri tanpa harus mengikuti cara perayaan di tempat lain. Ketenangan itu adalah bagian dari wajah Sinabang yang saya kenal.
 
-## Siang hari: pantai dan keluarga
+## Siang Hari: Pantai dan Keluarga
 
 Yang berbeda justru siang harinya. Pada masa libur akhir tahun, warga punya kebiasaan yang sudah lama berjalan, yaitu mengajak keluarga ke pantai. Pagi sampai siang, kendaraan mulai bergerak ke arah pesisir, dan pantai-pantai yang tadinya sepi berubah menjadi tempat berkumpul.
 
